@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multimedia</title>
+</head>
+<body>
+
+<!--
+1) Image (.png, .jpg, .jpeg, webp, .svg)
+2) Videos (.mp4, .webm)
+3) Audios (.mp3)
+4) Subtitles (.vtt)
+5) GIF (.gif)
+-->
+
+
+<!-- /////////////// Image //////////////// -->
+<!--
+  1) <img>
+  2) <picture>
+-->
+
+<!--
+<img src="assets/medium.jpg" alt="iphone image" title="iphone 14">
+<img src="assets/medium2.jpgx" alt="iphone image" title="iphone 14">
+-->
+
+<picture>
+  <source srcset="assets/large.jpg" type="image/jpg" media="(min-width: 1000px)">
+  <source srcset="assets/medium.jpg" type="image/jpg" media="(min-width: 800px)">
+  <source srcset="assets/small.jpg" type="image/jpg" media="(min-width: 300px)">
+
+  <img src="" title="iphone" alt="iphone">
+</picture>
+
+
+</body>
+</html>

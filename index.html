@@ -2,51 +2,38 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Tables</title>
+    <title>Multimedia</title>
 </head>
 <body>
 
-  <table border="1">
-    <thead>
-      <tr>
-        <th>ID</th>
-        <th>Name</th>
-        <th>Email</th>
-      </tr>
-    </thead>
+  <!--
+  1) Image (.png, .jpg, .jpeg, webp, .svg)
+  2) Videos (.mp4, .webm)
+  3) Audios (.mp3)
+  4) Subtitles (.vtt)
+  5) GIF (.gif)
+  -->
 
-    <tbody>
-      <tr>
-        <td>1</td>
-        <td>Kulin</td>
-        <td>kulin@gmail.com</td>
-      </tr>
 
-      <tr>
-        <td>2</td>
-        <td>Hasen</td>
-        <td>hasen@gmail.com</td>
-      </tr>
+  <!-- /////////////// Image //////////////// -->
+  <!--
+    1) <img>
+    2) <picture>
+  -->
 
-      <tr>
-        <td>3</td>
-        <td>Asanka</td>
-        <td>asa@gmail.com</td>
-      </tr>
+  <!--
+  <img src="assets/medium.jpg" alt="iphone image" title="iphone 14">
+  <img src="assets/medium2.jpgx" alt="iphone image" title="iphone 14">
+  -->
 
-      <tr>
-        <td>4</td>
-        <td>Sathira</td>
-        <td>sati@gmail.com</td>
-      </tr>
-    </tbody>
+  <picture>
+      <source srcset="assets/large.jpg" type="image/jpg" media="(min-width: 1000px)">
+      <source srcset="assets/medium.jpg" type="image/jpg" media="(min-width: 800px)">
+      <source srcset="assets/small.jpg" type="image/jpg" media="(min-width: 300px)">
 
-    <tfoot>
-      <th>ID</th>
-      <th>Name</th>
-      <th>Email</th>
-    </tfoot>
-  </table>
+      <img src="" title="iphone" alt="iphone">
+  </picture>
+
 
 </body>
 </html>
